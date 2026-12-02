@@ -57,7 +57,13 @@ body {
   line-height: 1.65;
   color: var(--ink-primary);
   background-color: var(--bg-cream);
+  accent-color: var(--honey-deep);
   -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--honey-tint);
+  color: var(--ink-primary);
 }
 
 img {
